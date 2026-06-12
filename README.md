@@ -18,10 +18,10 @@ Este projeto é um sistema de caixa para uma quitanda, desenvolvido em **Python*
 
 ##  Estrutura
 quitanda-caixa-flask/
-├── app.py              # Código principal
-├── requirements.txt    # Dependências
-├── Procfile            # Configuração para deploy no Render
-├── README.md           # Documentação
+- app.py              # Código principal
+- requirements.txt    # Dependências
+- Procfile            # Configuração para deploy no Render
+- README.md           # Documentação
 
 
 ## ▶️ Como rodar localmente
