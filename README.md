@@ -54,8 +54,11 @@ python app.py
 http://127.0.0.1:5000
 
 ##  Demonstração Online
-O sistema será disponibilizado em breve no Render.  
-Assim que o deploy estiver concluído, o link público será adicionado aqui.
+## 🌐 Demonstração Online
+[Acesse o sistema aqui]
+
+(https://quitanda-caixa-flask.onrender.com)
+
 
 ## Por que Flask?
 
