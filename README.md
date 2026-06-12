@@ -33,8 +33,12 @@ quitanda-caixa-flask/
 ## Crie um ambiente virtual:
 
 python -m venv venv
-venv\Scripts\activate   # Windows
-source venv/bin/activate # Linux/Mac
+
+## Windows
+venv\Scripts\activate 
+
+## Linux/Mac
+source venv/bin/activate
 
 ## Instale as dependências:
 
